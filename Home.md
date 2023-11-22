@@ -1,1 +1,1 @@
-Welcome to the Project1 wiki!
+[[Команда | https://github.com/Anastasia615/Project1/wiki/_new]]
